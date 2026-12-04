@@ -13,7 +13,8 @@ Updated: 4 December 2026
   - Arithmetic Operators
 - Skill test: Python (Basic)
 - Certificate: Earned
-- Certificate: Available in repository
+- Certificate URL: https://www.hackerrank.com/certificates/490800c5a46b
+- Certificate PDF: Available in cse103-lab-LAB3 repository
 
 ## LeetCode
 
@@ -22,15 +23,15 @@ Updated: 4 December 2026
   - Two Sum
   - Palindrome Number
 - Easy solved: 2
-- Medium attempted: 0
+- Medium attempted: 1 (Add Two Numbers)
 
 ## freeCodeCamp
 
 - Profile URL: https://www.freecodecamp.org/saksham-01
 - Current track: Responsive Web Design
 - Cat Photo App: Steps 1-15 completed
-- Cafe Menu: Steps 1-10 completed
-- Total steps completed: 25
+- Cafe Menu: Steps 1-11 completed
+- Total steps completed: 26
 
 ---
 
